@@ -1,7 +1,9 @@
 # RS485-Interface-for-Sun-GTIL2-1000/2000
 RS485 Modbus Interface for SUN GTIL2-1000/2000 MPPT inverter:
 ---------------------------------------------------------
-UPDATE 13.12.2026:RS485 Interface will be replaced by TruckiPCB V2. A T2SG WIFI or LAN Stick is needed for TruckiPCB V2. For more details see: https://trucki.de/shop -> TruckiPCB V2
+UPDATE 13.12.2026:RS485 Interface will be replaced by TruckiPCB V2. A T2SG WIFI or LAN Stick is needed for TruckiPCB V2. 
+For more details see: https://trucki.de/shop -> TruckiPCB V2
+
 <img src="/assets/images/TruckiPCBV2_SUN.jpg" height="400">
 
 UPDATE 11.10.2025: RS485 Interface from 13.08.2025 or younger now uses timer simulation to switch the SUN inverter ON / OFF (0W). No more need for ext. or int. Limiter hack. Do not enable any ext./int Limiter in SUN Display settings. Only 2 cables are needed between the SUN inverter and the RS485 pcb.
